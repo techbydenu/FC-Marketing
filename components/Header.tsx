@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function Header(){return <header className="header"><Link className="brand" href="/"><img src="/fc-marketing-logo.svg" alt="FC Marketing"/>FC <b>MARKETING</b></Link><nav><a href="/">Home</a><a href="/#posts">Posts</a><a href="/#about">About</a><a href="/#contact">Contact</a></nav><Link className="admin-link" href="/admin/login">Admin Login</Link></header>}
